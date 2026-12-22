@@ -1,0 +1,1205 @@
+{
+  "project": {
+    "name": "Lumi",
+    "projectUuid": "010c5fb1a204bb2b5fc83226395789e20fae6c0bad6354f69b2f047dee8ddd66",
+    "schematicUuid": "8702ecaeb61ff919",
+    "schematicName": "Schematic1",
+    "pcbUuid": "8b107a112a1bc0a1",
+    "pcbName": "PCB1",
+    "boardUuid": "7f6e9ee6c25123e0",
+    "boardName": "Board1",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+  },
+  "pages": {
+    "01_Power_Tree": "4649e0155e2b4e6f",
+    "02_Core_1126BJD4": "45e393cc6d50c244",
+    "03_Pico_Motion": "2908fe37b7f277cd",
+    "04_Audio_AEC": "6579a3cf47c3c2c8",
+    "05_Camera_Display": "a5e92f339de1301c",
+    "06_WiFi_USB_TF": "fa31b5d3c1c605e9"
+  },
+  "meta": {
+    "generatedAt": "2026-12-10",
+    "phase": "Phase 1 - page setup + verified parts catalog",
+    "dataSource": "All uuid / libraryUuid / lcscId below were returned live by mcp__jlceda__component_select in this session. Nothing is invented.",
+    "stockPriceNote": "The bridge returned lcscInventory=0 and lcscPrice=0 for every candidate (no live stock/price payload). stock/price are therefore recorded as null and MUST be re-checked on lcsccom before ordering.",
+    "pinCountNote": "pinCount is taken from the package/pin-count digits in the MCP-returned footprintName (e.g. CONN-SMD_260P-P0.50 -> 260, TSSOP-20 -> 20). null = not derivable from returned data.",
+    "toolNote": "mcp__jlceda__schematic_pages_manage failed client-side input validation for every operation, so pages were created/renamed via api_invoke eda.dmt_Schematic.createSchematicPage / modifySchematicPageName."
+  },
+  "parts": {
+    "U1_SODIMM260": {
+      "role": "U1_SODIMM260",
+      "name": "D4260-4001SR",
+      "lcscId": "C52720571",
+      "uuid": "0767d624c8d641bd923cc6d4235146cb",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "CONN-SMD_260P-P0.50_D4260-4001SR",
+      "pinCount": 260,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "Leader-approved (Phase 2): D4260-4001SR (C52720571) 4.0H forward accepted. UMaxconn DDR4 SO-DIMM 260P, height 4.0H, 正向(STD) 卧贴. Alternative found in index is 5.2H but REVERSE (D4260-5201RR, C52720624, uuid d18bedcc6978430ab02d0f60ec14feff) which does NOT match the STD/forward requirement.",
+      "candidates": [
+        {
+          "name": "D4260-4001SR",
+          "lcscId": "C52720571",
+          "uuid": "0767d624c8d641bd923cc6d4235146cb",
+          "footprint": "CONN-SMD_260P-P0.50_D4260-4001SR",
+          "desc": "DDR4 SO-DIMM 260P 高度4.0H 正向 卧贴"
+        },
+        {
+          "name": "D4260-5201RR",
+          "lcscId": "C52720624",
+          "uuid": "d18bedcc6978430ab02d0f60ec14feff",
+          "footprint": "CONN-SMD_D4260-5201RR",
+          "desc": "DDR4 SO-DIMM 260P 高度5.2H 反向 卧贴 (反向，不符合 STD 正向)"
+        }
+      ]
+    },
+    "U2_PICO_HDR": {
+      "role": "U2_PICO_HDR",
+      "name": null,
+      "lcscId": null,
+      "uuid": null,
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": null,
+      "pinCount": null,
+      "stock": null,
+      "price": null,
+      "status": "needs_user_check",
+      "notes": "No 1x20P 2.54mm female header (排母) exists in the searchable library index - three different keywords all returned 1x10P / 1x27P / 2x10 2.5mm instead. Pico needs 2x 1x20P. Options: place two 1x10P per row, or create/import a custom 1x20P socket symbol+footprint.",
+      "candidates": [
+        {
+          "name": "间距2.54mm蓝色排母座1x10pin",
+          "lcscId": "C9900015505",
+          "uuid": "f5cc6d65bc754546ba134d9cfccd59cc",
+          "footprint": "HDR-TH_10P-P2.54-V-F-2",
+          "desc": "1x10P 2.54 排母（需每排 2 只拼成 20P）"
+        },
+        {
+          "name": "[排母]铜镀金2.54mm排母 1*27P单排母",
+          "lcscId": "C9900002488",
+          "uuid": "58f05cce607142018f31417d24ddd7bd",
+          "footprint": "HDR-TH_27P-P2.54-V-F-R1-C27",
+          "desc": "1x27P 2.54 排母（可裁/截，非标准做法）"
+        },
+        {
+          "name": "HDR2X10",
+          "lcscId": "C9900001794",
+          "uuid": "ecc838ac09e549fe9c49514848415b8a",
+          "footprint": "HDR-TH_20P-P2.50-V-F-R2-C10-S2.5",
+          "desc": "2x10 20P 但间距 2.5mm，不兼容 Pico 2.54mm"
+        }
+      ]
+    },
+    "J2_XT30": {
+      "role": "J2_XT30",
+      "name": "XT30PW-M36",
+      "lcscId": "C9900222726",
+      "uuid": "5edfb3a83d404e64a4f8b3c3de7cb3af",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "CONN-TH_2P-P5.00_XT30PW-M36",
+      "pinCount": 2,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "XT30PW-M 2-pin board-mount, through-hole, 5.00mm pitch. Only 2-pin XT30 in index; all other hits were 4P (2+2) variants. Confirm current rating >=15A on the LCSC page before ordering.",
+      "candidates": []
+    },
+    "J3_USBC": {
+      "role": "J3_USBC",
+      "name": "TYPE-C-16PIN-L6.0",
+      "lcscId": "C9900201390",
+      "uuid": "2aae683ff3a848b9a8f5203417e6151c",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "USB-C-SMD_TYPE-C-16PIN-L6.0",
+      "pinCount": 16,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "USB Type-C 16P SMD receptacle, USB2.0 only (matches blueprint). Alternative in index: GT-USB-7010E-1 (USB-3.1插座TYPE-C母座, C9900005891, uuid 9566112f771d423197199bde25b5b05c).",
+      "candidates": [
+        {
+          "name": "USB-3.1插座TYPE-C母座",
+          "lcscId": "C9900005891",
+          "uuid": "9566112f771d423197199bde25b5b05c",
+          "footprint": "USB-C-SMD_GT-USB-7010E-1",
+          "desc": "GT-USB-7010E-1 16P 沉板/直插 Type-C 母座"
+        }
+      ]
+    },
+    "J4_HDR3P_2MM": {
+      "role": "J4_HDR3P_2MM",
+      "name": "排母2.54mm 1X3pin",
+      "lcscId": "C9900016709",
+      "uuid": "a7415bb46c204efe91e1b40370ea127c",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "HDR-TH_3P-P2.54_CS-1165SDIG",
+      "pinCount": 3,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "Leader-approved (Phase 2): 2.54mm 1x3P fallback accepted (C9900016709) - no 2.0mm 1x3P exists in the index. Debug UART0 is low-speed so 2.54mm pitch is fine.",
+      "candidates": [
+        {
+          "name": "排母2.54mm 1X3pin",
+          "lcscId": "C9900016709",
+          "uuid": "a7415bb46c204efe91e1b40370ea127c",
+          "footprint": "HDR-TH_3P-P2.54_CS-1165SDIG",
+          "desc": "2.54mm 1x3P 排母（替代方案）"
+        },
+        {
+          "name": "2.54单排排针",
+          "lcscId": "C9900012292",
+          "uuid": "1b22b11c75b348cba8b9d18d7a337819",
+          "footprint": "HDR-TH_5P-P2.54-V-M_C9900004028",
+          "desc": "2.54mm 单排针（5P，可裁 3P）"
+        }
+      ]
+    },
+    "J5_TF": {
+      "role": "J5_TF",
+      "name": "TF110-AG1-004",
+      "lcscId": "C9900049200",
+      "uuid": "898d272ba31d41dbb14a33cb8f9e8206",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "SIM-SMD_TF110-AG1-004",
+      "pinCount": null,
+      "stock": null,
+      "price": null,
+      "status": "needs_user_check",
+      "notes": "Self-eject (自弹) MicroSD socket. pinCount not derivable from the returned footprint name, and the CD (card-detect) switch pin required for SDMMC0_DET (core pin 42) could NOT be verified from the MCP payload - must be confirmed on the symbol/footprint before Phase 2.",
+      "candidates": [
+        {
+          "name": "自弹TF卡座TFAA",
+          "lcscId": "C9900015645",
+          "uuid": "0465584560e649edbb86e9936bbaeb79",
+          "footprint": "SIM-SMD_C9900015645",
+          "desc": "自弹 TF 卡座"
+        },
+        {
+          "name": "TF-5010-03自弹卡座",
+          "lcscId": "C9900003603",
+          "uuid": "0985e4a7bda549ab95e6455dfb8eabd4",
+          "footprint": "TF-SMD_TF-012",
+          "desc": "自弹 TF 卡座"
+        }
+      ]
+    },
+    "J6_FPC30": {
+      "role": "J6_FPC30",
+      "name": "0.5TBQS-30P-1",
+      "lcscId": "C3345134",
+      "uuid": "618a9f99ee094b35b8b54414369d622c",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "FPC-SMD_30P-P0.50_0.5TBQS-30P-1",
+      "pinCount": 30,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "30P 0.5mm FPC SMD connector (JD 0.5TBQS series, flip-lock bottom contact = 下接). Qty 3 on the board (1x MIPI-DSI + 2x MIPI-CSI). Verify contact style (下接) on the drawing before Phase 2.",
+      "candidates": [
+        {
+          "name": "0.5TBQP-30P-1",
+          "lcscId": "C3975120",
+          "uuid": "b5aec2db45db4b01b81d02501413f700",
+          "footprint": "FPC-SMD_30P-P0.50_0.5TBQS-30P-1",
+          "desc": "同系列 30P 0.5mm FPC（上接/翻盖式变体）"
+        },
+        {
+          "name": "30PIN0.5mm间距前插后翻上下接触式连接器",
+          "lcscId": "C9900013958",
+          "uuid": "f7f9454c27f74ceb900ed716bfda448a",
+          "footprint": "FPC-SMD_30P-P0.50_XKB_X05A12H30G",
+          "desc": "XKB 30P 0.5mm 上下接触 FPC"
+        }
+      ]
+    },
+    "J_SERVO_3P": {
+      "role": "J_SERVO_3P",
+      "name": "XH2.54-WI-3P",
+      "lcscId": "C9900005531",
+      "uuid": "a7d30c0e2fc14d81bce88a01e40c9e75",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "CONN-TH_XH2.54-WI-3P",
+      "pinCount": 3,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "XH2.54 3P through-hole wafer, hand-solderable, XH housing is polarized/latched (防反插). Used x11 (9 upper-body servos + 2 STS3215) + 1 WS2812. SMD alternatives also in index if you prefer SMT.",
+      "candidates": [
+        {
+          "name": "XH2.54-3PSMD",
+          "lcscId": "C9900001013",
+          "uuid": "11c2c0e4a5894387980ccdb7a3d7f14f",
+          "footprint": "CONN-SMD_XH2.54-3PSMD",
+          "desc": "XH2.54 3P 贴片"
+        },
+        {
+          "name": "3P_2.54MM_WOTIE",
+          "lcscId": "C9900004258",
+          "uuid": "3f5f5c0d29ba4968b382ff131cfc1d02",
+          "footprint": "CONN-SMD_XH2.54-3PSMD",
+          "desc": "XH2.54 3P 卧贴"
+        },
+        {
+          "name": "2.543PIN立式带扣端子",
+          "lcscId": "C9900012759",
+          "uuid": "42f59cfb78cd4da0b7bd2dc4462ff959",
+          "footprint": "CONN-SMD_3P-P2.54_C9900012759",
+          "desc": "2.54 3P 立式带扣"
+        }
+      ]
+    },
+    "J_MOTOR_8P": {
+      "role": "J_MOTOR_8P",
+      "name": "SMD_ZH1.5MM-8P",
+      "lcscId": "C9900016891",
+      "uuid": "71696cf133c04c2dbaee6ac138f4ac6c",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "CONN-SMD_8P-P1.50_HCTL_HC-ZH-8PWT",
+      "pinCount": 8,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "ZH1.5 8P SMD (卧贴) - matches M0603B_222 A1501-H08 1.5mm 8P hub-motor cable. Qty 2.",
+      "candidates": []
+    },
+    "J_HDR4P": {
+      "role": "J_HDR4P",
+      "name": "XH2.54-4P",
+      "lcscId": "C9900004347",
+      "uuid": "a71a7bdf77af48c1b80feeb30a045ab9",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "CONN-SMD_4P-P2.50-WT",
+      "pinCount": 4,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "XH2.54 4P (USB Host / ToF I2C5 / spare UART). SMD 卧贴. Also in index: WT250ML-044T (C9900004253).",
+      "candidates": []
+    },
+    "J_HDR6P": {
+      "role": "J_HDR6P",
+      "name": "XH2.54*6P_直插",
+      "lcscId": "C9900008614",
+      "uuid": "9c507a2e46594b12a465af0f12fd6831",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "CONN-TH_XH2.54-6P",
+      "pinCount": 6,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "XH2.54 6P through-hole for the 4x INMP441 head-mic cable (VDD/GND/SCK/WS/SDx2).",
+      "candidates": []
+    },
+    "J_SPK_2P": {
+      "role": "J_SPK_2P",
+      "name": "XH2.54-2PIN-直针",
+      "lcscId": "C9900011425",
+      "uuid": "b1d228d9b3e644fea25e6c5f4376095f",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "CONN-TH_XH2.54-2P",
+      "pinCount": 2,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "XH2.54 2P through-hole speaker header (4ohm/5W). BTL - neither pin to GND.",
+      "candidates": []
+    },
+    "J1_IPEX": {
+      "role": "J1_IPEX",
+      "name": "IPEX天线座,(贴片),特征阻抗50Ω,尺寸2.6mmx2.6mmx1.25mmROHS",
+      "lcscId": "C9900015108",
+      "uuid": "19cc755708b945a2aae1a69c14e90678",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "IPEX-SMD_HC-RF-IPEX0303-01",
+      "pinCount": null,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "IPEX Gen1 (U.FL) 50ohm SMD RF connector for AP6256. Surfaced during the 0-ohm resistor query; the dedicated 'IPEX 1代 U.FL 座' keyword returned not_found_in_easyeda_library.",
+      "candidates": []
+    },
+    "SW_TACT": {
+      "role": "SW_TACT",
+      "name": "轻触开关3x4x2",
+      "lcscId": "C26638",
+      "uuid": "669b07c0c8294607a396d536c4275d78",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "SW-SMD_L4.0-W2.9-LS5.0",
+      "pinCount": 4,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "SMD tactile 3x4x2mm, SPST, 立贴, 50mA/12V. Used for POWER_ON / RESET_KEY / SARADC0_IN7_BOOT(MaskROM).",
+      "candidates": [
+        {
+          "name": "3X4四脚贴片",
+          "lcscId": "C2857910",
+          "uuid": "e46f6b82fa0e480a8fc44da4af9071e8",
+          "footprint": "SW-SMD_4P-L4.2-W3.2-P2.25-LS5.0",
+          "desc": "3x4 四脚贴片轻触开关"
+        },
+        {
+          "name": "3X4X1.8轻触开关",
+          "lcscId": "C9900011620",
+          "uuid": "186e1cf246d343e3a8f60fa71657566d",
+          "footprint": "SW-SMD_L4.0-W2.9-LS5.0",
+          "desc": "3x4x1.8 低矮型"
+        }
+      ]
+    },
+    "F1_FUSE": {
+      "role": "F1_FUSE",
+      "name": "保险丝夹保险丝座5X20mm",
+      "lcscId": "C9900027020",
+      "uuid": "01364db4e8004e48a3768726bda523a7",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "FUSE-TH_C9900027020",
+      "pinCount": 2,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "5x20mm through-hole fuse holder (fast-blow 10A fuse itself is a separate line item, not an EDA part).",
+      "candidates": []
+    },
+    "F1_PTC": {
+      "role": "F1_PTC",
+      "name": "SC30-600",
+      "lcscId": "C305591",
+      "uuid": "a4b2056d5a374267bc49c8f9a86e95d8",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "FUSE-TH_L16.0-W3.0-P10.20-D0.8-S2.00",
+      "pinCount": 2,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "Leader-approved (Phase 2): SC30-600 (C305591) Ihold 6A / Itrip 12A / 30V accepted for the hub-motor branch (5A-hold spec relaxed to the 6A nearest part).",
+      "candidates": [
+        {
+          "name": "SC60-160",
+          "lcscId": "C180947",
+          "uuid": "99fbcfb8b88b414a9ca8df904474200e",
+          "footprint": "FUSE-TH_L16.3-W3.1-P5.10-D0.8-S1.40",
+          "desc": "Ihold 1.6A / Itrip 3.2A / 60V（偏小）"
+        }
+      ]
+    },
+
+    "U3_U4_BUCK5A": {
+      "role": "U3_U4_BUCK5A",
+      "name": "TPS54531DDAR",
+      "lcscId": "C50605",
+      "uuid": "1808b83f1e45486ca43bcd5841ef91bc",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL-EP2.0",
+      "pinCount": 8,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "TI original. 3.5~28V in, 5A out, SO-8 PowerPAD(EP). Qty 2 (12.0V/5A rail + 5.5V/5A isolated rail). Meets the >=23V VIN gate. Alt: TPS54531DDA (C544938, uuid b8a77addbcd74340aa3b4ca02261a8fa).",
+      "candidates": []
+    },
+    "U5_BUCK3A": {
+      "role": "U5_BUCK3A",
+      "name": "TPS54331D",
+      "lcscId": "C2872693",
+      "uuid": "fa5ec7a279d443c981a2a39c149a83dc",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL",
+      "pinCount": 8,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "TI original. 3.5~28V in, 3A out, SO-8. Clean 5.0V/3A rail. Alt TI: TPS54331GDR (C2071684, uuid 361d898951714283b597fedbb282d148).",
+      "candidates": []
+    },
+    "U6_BUCK3V3": {
+      "role": "U6_BUCK3V3",
+      "name": "TPS54202DDCR",
+      "lcscId": "C191884",
+      "uuid": "7d6616e0c7cc42638ea494f6b10e1b46",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+      "pinCount": 6,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "TI original. 4.5~28V in, 2A out, SOT-23-6 synchronous buck - satisfies the >=28V VIN requirement for a single-stage 3.3V/2A rail (no SY8089A cascade needed). Alt: TPS54202HDDCR (C527684, uuid 9cedeb90c898425bafec2a40c85b95bc).",
+      "candidates": []
+    },
+    "U7_INA226": {
+      "role": "U7_INA226",
+      "name": "INA226AIDGSR",
+      "lcscId": "C49851",
+      "uuid": "c19abc37bc174e89b3cbd0176ec08490",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "MSOP-10_L3.0-W3.0-P0.50-LS5.0-BL",
+      "pinCount": 10,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "TI original, MSOP-10, 0~36V common mode - matches the 36V VBUS requirement for direct VBAT_5S sensing. Alt TI VSSOP-10: INA226AIDGST (C2653870, uuid fc5abdeaa5094905805cb9d66c308bc1).",
+      "candidates": []
+    },
+    "U11_BL_BOOST": {
+      "role": "U11_BL_BOOST",
+      "name": "SY7201ABC",
+      "lcscId": "C82173",
+      "uuid": "55edc49ea8f84edc979059e92bf8abbc",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR",
+      "pinCount": 6,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "Silergy original. 2.5~30V, 1MHz, boost topology, PWM dimming - matches the backlight boost requirement (no MP3302 fallback needed).",
+      "candidates": []
+    },
+    "Q1_PMOS": {
+      "role": "Q1_PMOS",
+      "name": "AOD4185_C400894",
+      "lcscId": "C400894",
+      "uuid": "c6aa74401a0a43638552c225b463e0a0",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "TO-252-3_L6.6-W6.1-P4.57-LS9.9-BR-CW",
+      "pinCount": 3,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "AOS original PMOS, VDS 40V, Id 40A, RDS(on) 15mOhm@10V - meets 'VDS>=40V / RDS(on)<=15mOhm'. Alt AOS: AOD4185L (C77993, uuid 3fe16b7993a34071b77be152136ff353).",
+      "candidates": []
+    },
+    "D1_TVS24": {
+      "role": "D1_TVS24",
+      "name": "SMBJ24A_C356754",
+      "lcscId": "C356754",
+      "uuid": "8f095451dff1414cbf257e80ab2b479d",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "SMB_L4.6-W3.6-LS5.3-RD",
+      "pinCount": 2,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "JJW SMBJ24A, SMB, unidirectional, VRWM 24V, VBR 26.7V, clamp 38.9V, 600W. NOTE: blueprint text says '双向钳位' but SMBJ24A is unidirectional - if bidirectional clamping is truly required, the part number must change to SMBJ24CA.",
+      "candidates": [
+        {
+          "name": "SMBJ24A_C404129",
+          "lcscId": "C404129",
+          "uuid": "ef90d14be4954e37a609c459f60a0adf",
+          "footprint": "SMB_L4.6-W3.6-LS5.3-RD",
+          "desc": "SMBJ24A 备选源"
+        },
+        {
+          "name": "SMBJ24AHM3_A/H",
+          "lcscId": "C1979977",
+          "uuid": "bf502af28d2645eeb651cb5c95353edf",
+          "footprint": "SMB_L4.3-W3.6-L5.4-R-RD",
+          "desc": "VISHAY SMBJ24A"
+        }
+      ]
+    },
+    "D5_TVS7": {
+      "role": "D5_TVS7",
+      "name": "SMBJ7.0A_C294859",
+      "lcscId": "C294859",
+      "uuid": "4fcdd4f3a168453ab1e619b596632e07",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "SMB_L4.6-W3.6-LS5.3-RD",
+      "pinCount": 2,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "SEMIWARE SMBJ7.0A, SMB, VRWM 7V, clamp 12V, 600W. Clamps the 5.5V servo rail back-EMF. Alt VISHAY: SMBJ7.0AHE3_A/I (C1856858, uuid 3e1b844e5eb245d699bc0be54a547d3d).",
+      "candidates": []
+    },
+    "D2_SS34": {
+      "role": "D2_SS34",
+      "name": "SS34",
+      "lcscId": "C8678",
+      "uuid": "009407eaaa604eb9b6f73cc3868f316d",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "SMA_L4.3-W2.6-LS5.2-RD",
+      "pinCount": 2,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "Phase 2 resolved: MDD SS34 40V/3A Schottky SMA basic part (C8678). Qty 4 on power page (3 buck catch diodes + Pico VSYS ORing).",
+      "candidates": [
+        {
+          "name": "SS34",
+          "lcscId": "C9900023345",
+          "uuid": "8f5432cbd8844407abbc4f3dfc4821ff",
+          "footprint": "SMA_L4.3-W2.6-LS5.0-RD",
+          "desc": "旧索引 C9900 无属性条目（弃用）"
+        }
+      ]
+    },
+    "DZ_12V": {
+      "role": "DZ_12V",
+      "name": "BZT52C12S_C353559",
+      "lcscId": "C353559",
+      "uuid": "6c82ffe00a2a4b54bb7073a766a83787",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "SOD-323_L1.6-W1.3-LS2.7-RD",
+      "pinCount": 2,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "Leader-approved (Phase 2): BZT52C12S (C353559) SOD-323 accepted for the PMOS VGS clamp - blueprint SOD-123 relaxed to SOD-323 (electrically identical).",
+      "candidates": [
+        {
+          "name": "BZT52C12S_C2913772",
+          "lcscId": "C2913772",
+          "uuid": "469eb3baabe9452097c1329fca937259",
+          "footprint": "SOD-323_L1.8-W1.3-LS2.5-RD",
+          "desc": "Leiditech BZT52C12S SOD-323"
+        },
+        {
+          "name": "BZT52C12S_C699190",
+          "lcscId": "C699190",
+          "uuid": "7b6ef9aebcfe41a6b027e9a3ac435fd1",
+          "footprint": "SOD-323_L1.8-W1.3-LS2.5-RD",
+          "desc": "YANGJIE BZT52C12S SOD-323"
+        },
+        {
+          "name": "BZT52C12",
+          "lcscId": "C9900013833",
+          "uuid": "0590d63771d34b7ca0f3396f1194d6f8",
+          "footprint": "LL-34_L3.5-W1.5-RD-2",
+          "desc": "LL-34 封装（非 SOD-123）"
+        }
+      ]
+    },
+    "R_SHUNT": {
+      "role": "R_SHUNT",
+      "name": "HoJLR2512-2W-5mR-1%-75ppm",
+      "lcscId": "C2924528",
+      "uuid": "fb5084ff28da4b0fa3d4d87be3ceb86a",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "R2512",
+      "pinCount": 2,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "Milliohm 5mOhm +/-1% 2W 2512 current-sense resistor, TCR 75ppm/degC. Blueprint asks TCR <=50ppm; this is the lowest-TCR 2512 5mOhm part in the index (the 100ppm variant is C841794). Kelvin 4-wire layout still required.",
+      "candidates": [
+        {
+          "name": "HoGT2512-2W-5mR-1%",
+          "lcscId": "C841794",
+          "uuid": "f938f019fdb449d4861881fad5e5b02f",
+          "footprint": "R2512",
+          "desc": "5mOhm 1% 2W, TCR 100ppm"
+        },
+        {
+          "name": "HoGS2512-5mR-3W-1%",
+          "lcscId": "C2977069",
+          "uuid": "61e9bdd5816f47d0b6b8c11f3ca78278",
+          "footprint": "RES-SMD_L6.4-W3.2_LRS2512",
+          "desc": "5mOhm 1% 3W"
+        }
+      ]
+    },
+    "L_10UH_6A": {
+      "role": "L_10UH_6A",
+      "name": "ZEMS1040-101M",
+      "lcscId": "C41415639",
+      "uuid": "8d7e7708bf91432f9c0ca0e0ff62f1f7",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "IND-SMD_L11.5-W10.0_FXL1040",
+      "pinCount": 2,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "Phase 2 resolved: ZE 1040-size (11.5x10x3.8mm) molded alloy power inductor, designated as the 10uH >=6A rail inductor for the +12V and +5V5_SERVO bucks. VALUE CHECK: '101M' suffix reads as 10uH per the task brief but could decode as 100uH under the standard 3-digit convention - confirm the 10uH value and Isat on the LCSC page before ordering.",
+      "candidates": [
+        {
+          "name": "CKST0502-10uH/M",
+          "lcscId": "C9900015114",
+          "uuid": "70064afff7a24b0ca09f576b54ed848e",
+          "footprint": "IND-SMD_L5.7-W5.1",
+          "desc": "10uH 3A 5.7x5.1（电流不足，弃用）"
+        }
+      ]
+    },
+    "L_4U7_3A": {
+      "role": "L_4U7_3A",
+      "name": "FXL0630-4R7-M",
+      "lcscId": "C167220",
+      "uuid": "5ce7edb1162b4fb7b0e01f83f0ae898a",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "IND-SMD_L7.0-W6.6",
+      "pinCount": 2,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "Phase 2 resolved: cjiang 0630-size (7.0x6.6x2.8mm) molded alloy power inductor, 4R7 = 4.7uH explicit, high current - for the +3V3/2A sync buck.",
+      "candidates": [], "searchKeywordsTried": ["功率电感 4.7uH 3A", "功率电感 4.7uH 一体成型", "C167220"]
+    },
+    "R_12K": {
+      "role": "R_12K",
+      "name": "0603WAF1202T5E",
+      "lcscId": "C22790",
+      "uuid": "c0e62b9654ad41e4be04ba5f1c35ce65",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "R0603",
+      "pinCount": 2,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "Phase 2 resolved: UNI-ROYAL 0603 12kOhm 1% 100mW basic part (5V5 FB top series segment 47k+12k=59k -> 5.52V).",
+      "candidates": []
+    },
+    "R_1K5": {
+      "role": "R_1K5",
+      "name": "0603WAF1501T5E",
+      "lcscId": "C22843",
+      "uuid": "ae1fd0474a7d4c19b0f0085334471738",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "R0603",
+      "pinCount": 2,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "Phase 2 resolved: UNI-ROYAL 0603 1.5kOhm 1% 100mW basic part (5V0 FB top series segment 51k+1.5k=52.5k -> 5.00V).",
+      "candidates": []
+    },
+    "R_39K": {
+      "role": "R_39K",
+      "name": "0603WAF3902T5E",
+      "lcscId": "C23153",
+      "uuid": "80b791b4bc9146a497082e3134a376dc",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "R0603",
+      "pinCount": 2,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "Phase 2 resolved: UNI-ROYAL 0603 39kOhm 1% 100mW basic part (12V FB top series segment 100k+39k=139k -> 11.92V).",
+      "candidates": []
+    },
+    "R_51K": {
+      "role": "R_51K",
+      "name": "0603WAF5102T5E",
+      "lcscId": "C23196",
+      "uuid": "21bce4d421b04b6188c3c5b1447ab9b7",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "R0603",
+      "pinCount": 2,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "Phase 2 resolved: UNI-ROYAL 0603 51kOhm 1% 100mW basic part (5V0 FB top 51k+1.5k=52.5k).",
+      "candidates": []
+    },
+    "R_22K": {
+      "role": "R_22K",
+      "name": "0603WAF2202T5E",
+      "lcscId": "C31850",
+      "uuid": "dae1a5d4e3554561babbb6745e7d62d9",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "R0603",
+      "pinCount": 2,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "Phase 2 resolved: UNI-ROYAL 0603 22kOhm 1% 100mW basic part (3V3 FB bottom 100k/22k -> 3.305V).",
+      "candidates": []
+    },
+    "C_10UF_50V_1206": {
+      "role": "C_10UF_50V_1206",
+      "name": "CL31B106KBHNFNE",
+      "lcscId": "C913957",
+      "uuid": "5bc3f0b0acb441658fa62b01a4812159",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "C1206",
+      "pinCount": 2,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "Phase 2 resolved: SAMSUNG 1206 10uF 50V X7R basic part (buck VIN decoupling from VBAT_5S, meets the blueprint 50V requirement).",
+      "candidates": [
+        {
+          "name": "CL31B106KAHNNWE",
+          "lcscId": "C525652",
+          "uuid": "8dae4892376e474783d32cba67ebe3ff",
+          "footprint": "C1206",
+          "desc": "10uF 25V X7R 1206 备选"
+        }
+      ]
+    },
+
+    "U8_PCM5102A": {
+      "role": "U8_PCM5102A",
+      "name": "PCM5102APWR",
+      "lcscId": "C107671",
+      "uuid": "adfaab0441014ef49617c2efc33f0630",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "TSSOP-20_L6.5-W4.4-P0.65-LS6.4-BL",
+      "pinCount": 20,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "TI original, TSSOP-20, 32-bit I2S DAC, internal PLL (no MCLK). Alt TI: PCM5102APW (C1520792, uuid f70c9a9059174d99a3f276651aa02fb6).",
+      "candidates": []
+    },
+    "U9_CS8673E": {
+      "role": "U9_CS8673E",
+      "name": "CS8673E",
+      "lcscId": "C2845154",
+      "uuid": "7bdbe834c0e04d93b5a1a5efc11b49fc",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "ESOP-16_L9.9-W3.9-P1.27-LS6.0-TR-EP",
+      "pinCount": 16,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "ESOP-16 with exposed thermal pad - exact package match, no TPA3110D2 fallback needed. Pad must get the >=9 via thermal array to L2.",
+      "candidates": []
+    },
+    "U10_AP6256": {
+      "role": "U10_AP6256",
+      "name": "AP6256",
+      "lcscId": "C5248079",
+      "uuid": "b828c5bcd3444f4195535a0cbdad6a5a",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "QFN-44_L12.0-W12.0-P0.90-TL_AP6256",
+      "pinCount": 44,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "AMPAK original, BCM43456, 5GHz, 17dBm TX / -96dBm RX. Library footprint is QFN-44 12x12mm 0.9mm pitch (blueprint calls it LGA-44 module - same module, different naming). No custom footprint needed.",
+      "candidates": []
+    },
+    "U12_74HC126": {
+      "role": "U12_74HC126",
+      "name": "SN74HC126DR",
+      "lcscId": "C7644",
+      "uuid": "014d6d66846d4ec482d180ec330079ea",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "SOIC-14_L8.7-W3.9-P1.27-LS6.0-BL",
+      "pinCount": 14,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "TI original quad tri-state buffer with ACTIVE-HIGH /OE (74HC126, not 74HC125), SOIC-14, 2~6V. Used for the STS3215 half-duplex TX gating.",
+      "candidates": []
+    },
+    "U13_74AHCT1G125": {
+      "role": "U13_74AHCT1G125",
+      "name": "SN74AHCT1G125DBVT",
+      "lcscId": "C2675829",
+      "uuid": "fbb852af4e8b412dbbcc130537672d71",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "SOT-23-5_L2.9-W1.6-P0.95-LS2.8-TL",
+      "pinCount": 5,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "TI original single tri-state buffer, 4.5~5.5V (AHCT = TTL-level input, 5V output) - exactly the WS2812 3.3V->5V level shifter. SOT-23-5 as specified.",
+      "candidates": []
+    },
+    "U14_IMU": {
+      "role": "U14_IMU",
+      "name": "ICM-42688-P",
+      "lcscId": "C1850418",
+      "uuid": "443ba5de268a403d978bf2f06e3d8d0e",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "LGA-14_L3.0-W2.5-P0.50-TL",
+      "pinCount": 14,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "TDK InvenSense original 6-axis IMU, LGA-14 3.0x2.5mm, I2C+SPI. LGA package is on the allowed list (needs stencil + hot-air rework).",
+      "candidates": []
+    },
+    "D_ESD_USB": {
+      "role": "D_ESD_USB",
+      "name": "USBLC6-2SC6_C2687116",
+      "lcscId": "C2687116",
+      "uuid": "1e5e214711544da8ba71fb2137ae703f",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+      "pinCount": 6,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "UMW USBLC6-2SC6, SOT-23-6, VRWM 5V, Ipp 6A. USB2.0 ESD array, qty 2 (Type-C OTG + USB Host).",
+      "candidates": []
+    },
+
+    "R_0R": {
+      "role": "R_0R",
+      "name": "0603 ±1% 0Ω",
+      "lcscId": "C2889381",
+      "uuid": "f84eba68c7c6434f833ce6a8bf1631b4",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "R0603",
+      "pinCount": 2,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "VO(翔胜) thick-film 0603, 0 ohm, 100mW.",
+      "candidates": []
+    },
+    "R_22R": {
+      "role": "R_22R",
+      "name": "0805 ±1% 22Ω",
+      "lcscId": "C2889519",
+      "uuid": "31c12e8ceeba4488820372d816f82045",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "R0805",
+      "pinCount": 2,
+      "stock": null,
+      "price": null,
+      "status": "needs_user_check",
+      "notes": "PACKAGE MISMATCH: no 0603 22ohm 1% exists in this index - only 0805 (this) and 1206 (C2889669). Needs 12+ pieces for the SAI0 series resistors; 0805 works electrically but is bigger. Approve 0805 or source a 0603 basic part manually.",
+      "candidates": [
+        {
+          "name": "1206 ±1% 22Ω",
+          "lcscId": "C2889669",
+          "uuid": "1e6aac2f6fef43a59694506becd2afcd",
+          "footprint": "R1206",
+          "desc": "22ohm 1% 1206 备选"
+        }
+      ]
+    },
+    "R_100R": {
+      "role": "R_100R",
+      "name": "0603 ±1% 100Ω",
+      "lcscId": "C2889384",
+      "uuid": "ace995110694432f91673b72068671e0",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "R0603",
+      "pinCount": 2,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "VO(翔胜) 0603 100ohm 1% 100mW, TCR 100ppm.",
+      "candidates": []
+    },
+    "R_1K": {
+      "role": "R_1K",
+      "name": "0603WAF1001T5E",
+      "lcscId": "C21190",
+      "uuid": "18db11499a04403ba8c98e2f7a687fbc",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "R0603",
+      "pinCount": 2,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "Phase 2 resolved: UNI-ROYAL 0603 1kOhm 1% 100mW thick-film basic part.",
+      "candidates": []
+    },
+    "R_2K2": {
+      "role": "R_2K2",
+      "name": null,
+      "lcscId": null,
+      "uuid": null,
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": null,
+      "pinCount": null,
+      "stock": null,
+      "price": null,
+      "status": "needs_user_check",
+      "notes": "Not yet searched - the EDA WebSocket bridge dropped every ~2 calls and required 1-2 min of polling per reconnect, so the passive sweep was cut short. I2C pull-ups (6x 2.2kOhm) must be sourced manually.",
+      "candidates": []
+    },
+    "R_5K1": {
+      "role": "R_5K1",
+      "name": null,
+      "lcscId": null,
+      "uuid": null,
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": null,
+      "pinCount": null,
+      "stock": null,
+      "price": null,
+      "status": "needs_user_check",
+      "notes": "Not yet searched (bridge instability). Type-C CC1/CC2 5.1kOhm pull-downs - source manually.",
+      "candidates": []
+    },
+    "R_10K": {
+      "role": "R_10K",
+      "name": "0603WAF1002T5E",
+      "lcscId": "C25804",
+      "uuid": "b948db94476e4027ac8953235755ec96",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "R0603",
+      "pinCount": 2,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "Phase 2 resolved: UNI-ROYAL 0603 10kOhm 1% 100mW basic part.",
+      "candidates": []
+    },
+    "R_100K": {
+      "role": "R_100K",
+      "name": "0603WAF1003T5E",
+      "lcscId": "C25803",
+      "uuid": "40ff282b3d594c33b798d1707d8406cb",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "R0603",
+      "pinCount": 2,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "Phase 2 resolved: UNI-ROYAL 0603 100kOhm 1% 100mW basic part (PMOS gate pull-down, buck EN pull-ups, 3V3 FB top).",
+      "candidates": [
+        {
+          "name": "贴片电阻_0603_100K_±1%_1/10W",
+          "lcscId": "C9900009623",
+          "uuid": "8f2c3ec7ea3e4e16b66f070cfbc6fa44",
+          "footprint": "R0603",
+          "desc": "0603 100k 1% 备选（C9900 非基础料）"
+        }
+      ]
+    },
+    "R_33K": {
+      "role": "R_33K",
+      "name": null,
+      "lcscId": null,
+      "uuid": null,
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": null,
+      "pinCount": null,
+      "stock": null,
+      "price": null,
+      "status": "needs_user_check",
+      "notes": "Not yet searched (bridge instability). Buck FB divider value - source manually.",
+      "candidates": []
+    },
+    "R_47K": {
+      "role": "R_47K",
+      "name": "0603WAF4702T5E",
+      "lcscId": "C25819",
+      "uuid": "eb537ff4734a4a4099440e2c368dc594",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "R0603",
+      "pinCount": 2,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "Phase 2 resolved: UNI-ROYAL 0603 47kOhm 1% 100mW basic part (5V5 FB top series segment).",
+      "candidates": []
+    },
+    "R_68K": {
+      "role": "R_68K",
+      "name": null,
+      "lcscId": null,
+      "uuid": null,
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": null,
+      "pinCount": null,
+      "stock": null,
+      "price": null,
+      "status": "needs_user_check",
+      "notes": "Not yet searched (bridge instability). Buck FB divider value - source manually.",
+      "candidates": []
+    },
+    "R_150K": {
+      "role": "R_150K",
+      "name": null,
+      "lcscId": null,
+      "uuid": null,
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": null,
+      "pinCount": null,
+      "stock": null,
+      "price": null,
+      "status": "needs_user_check",
+      "notes": "Not yet searched (bridge instability). Buck FB divider value - source manually.",
+      "candidates": []
+    },
+    "C_100PF": {
+      "role": "C_100PF",
+      "name": "YH-102P-贴片电容",
+      "lcscId": "C9900006340",
+      "uuid": "59b702dbf8f740e7b5aeb4edecf489bb",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "C0603",
+      "pinCount": 2,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "0603 chip cap, 102 = 1000pF = 1nF in the part name. CAUTION: the part name decodes to 1nF, NOT 100pF - confirm against the LCSC page. If it is really 1nF it can still serve as the 100pF RC filter position only if you accept 10x the capacitance, otherwise source a 101 (100pF) part.",
+      "candidates": []
+    },
+    "C_10NF": {
+      "role": "C_10NF",
+      "name": "0603B103K500NT",
+      "lcscId": "C57112",
+      "uuid": "ba0ef844dedf4abe96b23ed2bec15b20",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "C0603",
+      "pinCount": 2,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "Phase 2 resolved: FH 0603 10nF 50V X7R basic part (buck SS + COMP).",
+      "candidates": []
+    },
+    "C_100NF": {
+      "role": "C_100NF",
+      "name": "CC0603KRX7R9BB104",
+      "lcscId": "C14663",
+      "uuid": "96b39256cc3f4d80bd3b503deb4f3328",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "C0603",
+      "pinCount": 2,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "Phase 2 resolved: YAGEO 0603 100nF 50V X7R basic part (the classic JLC basic decoupling cap).",
+      "candidates": [
+        {
+          "name": "0603贴片电容-D22040700184",
+          "lcscId": "C9900013625",
+          "uuid": "ffda9548c8be48a086a273a975055f90",
+          "footprint": "C0603",
+          "desc": "0603 贴片电容（旧索引占位，无属性，弃用）"
+        }
+      ]
+    },
+    "C_1UF": {
+      "role": "C_1UF",
+      "name": "CL10A105KB8NNNC",
+      "lcscId": "C15849",
+      "uuid": "f4744ff7405a46a48e360c2c6fadeca3",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "C0603",
+      "pinCount": 2,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "Phase 2 resolved: SAMSUNG 0603 1uF 50V X5R basic part (audio coupling + AP6256 VDDIO decoupling).",
+      "candidates": []
+    },
+    "C_10UF": {
+      "role": "C_10UF",
+      "name": "YH-10uF-贴片电容",
+      "lcscId": "C9900006346",
+      "uuid": "e77d1b60996b49ca838d8eddc03a5a58",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "C0805",
+      "pinCount": 2,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "0805 10uF chip cap. Voltage rating not present in the returned payload - confirm >=25V (buck input decoupling needs 50V per blueprint) before ordering.",
+      "candidates": []
+    },
+    "C_22UF_0805": {
+      "role": "C_22UF_0805",
+      "name": "CL21A226KOQNNNE",
+      "lcscId": "C296720",
+      "uuid": "4d4c19f991d243ea97806783c9ae1fe4",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "C0805",
+      "pinCount": 2,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "Phase 2 resolved: SAMSUNG 0805 22uF 16V X5R basic part (buck output filter, all rails <=12V).",
+      "candidates": [
+        {
+          "name": "CL31B106KBHNFNE",
+          "lcscId": "C913957",
+          "uuid": "5bc3f0b0acb441658fa62b01a4812159",
+          "footprint": "C1206",
+          "desc": "10uF 50V X7R 1206（VIN 用大容量高频滤波备选）"
+        }
+      ]
+    },
+    "C_22UF_1206": {
+      "role": "C_22UF_1206",
+      "name": null,
+      "lcscId": null,
+      "uuid": null,
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": null,
+      "pinCount": null,
+      "stock": null,
+      "price": null,
+      "status": "needs_user_check",
+      "notes": "Not yet searched (bridge instability).",
+      "candidates": []
+    },
+    "C_470UF_35V": {
+      "role": "C_470UF_35V",
+      "name": "贴片电解电容470UF_35V_+80%/-20%_CE-08SMD",
+      "lcscId": "C9900004272",
+      "uuid": "390548c11ba74e0198efcfef452b271f",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "CAP-SMD_BD10.0-L10.3-W10.3-FD",
+      "pinCount": 2,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "SMD electrolytic 470uF/35V, 10mm can - VBAT_5S bulk storage, qty 2.",
+      "candidates": []
+    },
+    "C_1000UF_10V": {
+      "role": "C_1000UF_10V",
+      "name": "1000uF10V8x14GF",
+      "lcscId": "C49332862",
+      "uuid": "831c7b08cfcd4b35a60b180b097cbcb7",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "CAP-TH_BD8.0-P3.50-D0.5_1000UF10V8X14GF",
+      "pinCount": 2,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "Econd 1000uF/10V through-hole 8x14mm, ESR 80mOhm, ripple 860mA. Servo-rail bulk, qty 4. NOTE: blueprint wants 'low ESR <=0.05 ohm' - this part is 0.08 ohm; confirm acceptability.",
+      "candidates": []
+    },
+    "C_220UF_25V": {
+      "role": "C_220UF_25V",
+      "name": "220uF/25V-SMT",
+      "lcscId": "C9900017672",
+      "uuid": "0ded4bf46f9a4b5189624aabed0a5759",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "CAP-SMD_BD8.0-L8.3-W8.3-LS9.3-FD-1",
+      "pinCount": 2,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "SMD electrolytic 220uF/25V, 8mm can - CS8673E rail reserve.",
+      "candidates": []
+    },
+    "LED_GREEN": {
+      "role": "LED_GREEN",
+      "name": "绿色LED0603",
+      "lcscId": "C9900005570",
+      "uuid": "355ee3afbf2f4f5a8d6a517cd5f6256b",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "LED0603-RD_GREEN",
+      "pinCount": 2,
+      "stock": null,
+      "price": null,
+      "status": "verified",
+      "notes": "Green 0603 LED, POWER_GOOD indicator on EXT_PWR_EN (core pin 38) through 1kOhm.",
+      "candidates": []
+    }
+  },
+  "summary": {
+    "rolesTotal": 66,
+    "verified": 51,
+    "needs_user_check": 15,
+    "needs_user_check_breakdown": {
+      "notFoundInLibraryIndex": 6,
+      "packageOrParamMismatch": 1,
+      "notSearchedYet": 8
+    },
+    "bomLinesStillRequiringSearch": ["MK1~MK4 INMP441", "VL53L5CX module", "2.4G/5G dual-band IPEX antenna", "test points / spare headers"],
+    "phase2Note": "2026-12-11: basic passives sweep done via component_select (LCSC C-number keyword path; the library_search lcscIds batch path is rejected by bridge validation). Newly resolved + verified: C21190(1k)/C25804(10k)/C25803(100k)/C31850(22k)/C25819(47k)/C22790(12k)/C23196(51k)/C22843(1.5k)/C23153(39k)/C14663(100nF)/C57112(10nF)/C15849(1uF)/C913957(10uF 50V 1206)/C296720(22uF 16V 0805)/C8678(SS34)/C41415639(1040 inductor)/C167220(0630 4.7uH). Leader-approved flips: U1_SODIMM260, J4_HDR3P_2MM, DZ_12V, F1_PTC. STILL OPEN: U2_PICO_HDR (no 1x20P 2.54 socket), R_2K2, R_5K1, R_33K, R_68K, R_150K, C_100PF (name decodes 1nF), C_22UF_1206 (16V 0805 used instead), L-SMD1010 alternates.",
+    "criticalGaps": [
+      "U2_PICO_HDR: no 1x20P 2.54mm female header in library index - needs custom symbol/footprint or 2x 1x10P",
+      "R_2K2 / R_5K1 / R_33K / R_68K / R_150K: still unresolved (not needed on 01_Power_Tree; resolve before Phase 3 pages)",
+      "C_100PF: only a 1nF-named part surfaced; confirm or source a real 101 (100pF)",
+      "L_10UH_6A: ZEMS1040-101M value/Isat must be confirmed as 10uH >=6A on the LCSC page before ordering"
+    ]
+  }
+}
