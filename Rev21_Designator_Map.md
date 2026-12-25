@@ -1,6 +1,58 @@
 # Rev 2.1 — Global Sequential Designator Map
 
-Total: **343** components (1:1 with `Lumi_MainBoard_V1.0_Rev21_Final_BOM.csv` — 0 missing / 0 extra). Numbering is global and sequential, Page 01 → Page 06, in placement order within each page. `U1` = CORE-1126BJD4 (pinned).
+Total: **342** components (1:1 with `Lumi_MainBoard_V1.0_Rev21_Final_BOM.csv` — 0 missing / 0 extra). Numbering is global and sequential, Page 01 → Page 06, in placement order within each page. `U1` = CORE-1126BJD4 (pinned). **2026-12-24 起 EDA 实置 324；2026-12-25 起 EDA 实置 334（见最上方增补）。**
+
+> 2026-12-25 增补：01_Power_Tree Box2 充电前端整体换代——删除旧「充电自动关断开关 + 宽压插拔检测」16 件
+> （J2/Q2/Q3/Q4/Q5/Q6/DZ2/DZ3/R4/R5/R6/R7/R8/R9/R10/C4 及区内全部导线与 8 个网络标签），换装
+> **板上 Type-C 升降压快充（3S/45W）**：
+> **U15 = BQ25798RQMR（C2876593，TI QFN-29 1~4 节降压/升压充电）**；**U16 = HUSB238（C7471904，PD 取诱）**；
+> **J34 = TYPE-C-31-M-12（C165948，16P，Name=TYPE-C-CHG）**；**D14 = SMBJ24A（C356754，VBUS 钳位，A→GND）**；
+> **L6 = FXL0630-2R2-M（C167218，2.2µH 功率电感，SW1/SW2 之间）**；**LED2 = C72043 绿 0603（CHG_STAT 指示，
+> A 极经 R127 2.2kΩ/C4190 接 CHG_REGN，C 极=CHG_STAT）**；
+> R121=13.7kΩ(C22793) PROG（定 3S/750kHz）；R122/R123=10kΩ(C25804) TS 分压（CHG_REGN→TS→GND）；
+> R124=10kΩ(C25804) ILIM_HIZ 上拉至 CHG_REGN；R125=10kΩ(C25804) CE# 下拉（CHG_CUTOFF→U1.106）；
+> R126=10kΩ(C25804) INT# 上拉至 +3V3（CHG_DET_N→U1.122）；
+> C119/C120=47nF/50V(C1622) BTST1/BTST2 自举；C121=4.7µF/25V(C1779) REGN；C122/C123=1µF/50V(C28323) VBUS；
+> C124/C125=10µF/50V(C440198) + C126=100nF(C14663) PMID；C127/C128=10µF/25V(C15850) + C129=100nF SYS_PWR；
+> C130=10µF/25V(C15850) + C131=100nF(C14663) VBAT_3S。
+> **动静分流**：U3/U5 输入端网络标签 VBAT_3S → **SYS_PWR**（= U15.25 SYS 输出；实测 9 引脚随移：
+> U3-3/U5-2/C5-2/C6-2/C20-2/C21-2/C116-2/C118-2/R20-2），**U4 仍 VBAT_3S 不变**，
+> Box1 电池链（J1→F1→Q1→R2→VBAT_3S）分毫未动。
+> 连接：J34 A4B9/B4A9=CHG_VBUS、A1B12/B1A12/1/2/3/4(壳腿)=GND、A5/B5=CHG_CC1/CC2(→U16.4/5)、
+> A6/B6=CHG_DP、A7/B7=CHG_DN(→U15.6/7)、A8/B8=NC；U16：1=CHG_VBUS、6/7=I2C5_SDA/SCL、11=GND、
+> 2/3/8/9/10=NC；U15：1=CHG_STAT、2/3/8/9=CHG_VBUS、4=CHG_BTST1、5=CHG_REGN、10/11/27=GND、
+> 12/24=NC、13=CHG_CUTOFF、14/15=I2C5_SCL/SDA、16=CHG_TS、17=CHG_ILIM、18/22/23=VBAT_3S、
+> 19=CHG_BTST2、20=CHG_PROG、21=CHG_DET_N、25=SYS_PWR、26/28=CHG_SW2/SW1（L6 两端；C120/C119 自举）、29=CHG_PMID。
+> EDA 网表实测：**334 components，全部 56 个新器件引脚逐位核对 ERRORS(0)**；I2C5_SCL/SDA 仅新增 U15/U16 引脚、
+> 原成员零丢失；CHG_CUTOFF/CHG_DET_N 正确挂 U1.106/U1.122；除上述 9 引脚 SYS_PWR 迁移外**全工程逐引脚零回归**
+> （另将 04 页 AMP_BYPASS/AMP_SPK_P/AMP_SPK_N 三网名复原——先前会话遗留的无名化，连接性本就完好）。
+> DRC **0 error / 0 fatal**，warn 3 条全部既有（04 页 AMP_DAC_IN ONENETNAME ×1[即 12-24 所记 $4N585..601
+> 陈旧残影之一，未自清] + ATTRMATCHCODE ×2；Box2 汇流线改为逐脚标签，新增警告归零，总警告 7→3）。
+> 导出：scratch/post_bq25798.net + post_bq25798_bom.csv。
+
+> 2026-12-24 增补：04_Audio_AEC Box2 功放级换代——U11: CS8673E(C2845154) → **NS4150B（C189961，Nsiway
+> MSOP-8；注意库内器件名为 `NS4150B_C189961`，按名 'NS4150B' 放置会误中用户上传件 C9900015706）**；
+> J22: B2B-XH-A(C19272845, XH2.54) → **A1251WV-S-2P（C225104, CJT MX1.25 立贴）**, Name=MX1.25-2P；
+> R78/R79: 1kΩ(C21190) → **100kΩ(C25803)**（原位原旋 90°，引脚零位移）；**C73/C76/C79/C80/C81/C82 删除**
+> （330→324）。供电 VBAT_3S→**+5V0_CLEAN→FB1→AMP_5V**（AMP_PVCC 消亡，FB1-1 退出 VBAT_3S）；
+> 差分输入 **U10.7→C72→R78→U11.3(INP)** + **AGND→C78→R79→U11.4(INN)**（Av=2.4×，fc≈1.6Hz），
+> **U10.6 置 No-Connect**；U11.1=AMP_SD_CTRL、U11.2→C77→GND(Bypass)、U11.7=GND、
+> U11.8/5→J22.1/2（BTL 喇叭 AMP_SPK_P/N）、J22.3/4 壳腿=GND。
+> EDA 网表实测：**324 components**；消亡 15 网（AMP_PVCC/AMP_BSPR/AMP_BSNR/AMP_OUTPR_NC/AMP_OUTNR_NC/
+> $4N534/535/537/547/549/551~554）、新增 7 网（AMP_5V/AMP_DAC_IN/AMP_BYPASS/AMP_INN/AMP_INN_FILT/
+> AMP_SPK_P/AMP_SPK_N），**除上述外全工程逐引脚零回归**；DRC 0 error
+> （warn=2 条既有 ATTRMATCHCODE + 5 条指向不存在网络($4N585..601)的 ONENETNAME 陈旧残影——
+> 网表与全 6 页导线扫描均无对应对象，重开工程应自清）。
+> 导出：scratch/post_ns4150b.net + post_ns4150b_bom.csv。
+
+> 2026-12-23 增补：01_Power_Tree 删除 **SW1**（电池开关 XY301V-A-5.0-2P）——R2.2 直连 VBAT_3S 母线
+>（水平导线并入原 VBAT_3S 组）；U2.8(VBUS)/U2.9(VIN-) 网名 VBAT_BAT → **VBAT_3S**，VBAT_BAT 网络消亡；
+> U2.10(VIN+) 仍在 VBAT_PRE（与 R2.1/Q1.S/DZ1.K 同网）。**Q1/Q2/Q3 由 C400894(AOS AOD4185) 换为
+> C5346822（UMW AOD4185，TO-252）**，同位同旋（90°/90°/270°），S/D 引脚零位移，G 脚（新旧符号栅极侧差 10mil）
+> 各补 10mil 延伸线接入原栅极网。EDA 网表实测：**330 components / 245 nets / 0 dangling**（331→330，仅 -SW1），
+> 除 VBAT_3S（−SW1-2，+R2-2/U2-8/U2-9）与 VBAT_BAT 消亡外全部网络逐引脚不变；
+> DRC 0 error / 0 electrical warning（仅 2 条与本次改动无关的既有 ATTRMATCHCODE 属性码 warning）。
+> BOM：Q1,Q2,Q3 = AOD4185(UMW) · C5346822 ×3；C400894 = 0；SW1 = 0。
 
 > 2026-12-22 增补：新增 C116..C118（01_Power_Tree，VBAT_3S/GND 退耦，C15850 0805 10uF/25V）；
 > R116/R117 由 1.5kΩ 改为 **C23162（0603 4.7kΩ）** I2C5 上拉。EDA 网表实测：331 components / 246 nets / 0 dangling，
@@ -10,19 +62,19 @@ Total: **343** components (1:1 with `Lumi_MainBoard_V1.0_Rev21_Final_BOM.csv` �
 
 | Prefix | Range | Count |
 |---|---|---|
-| R | R1..R127 | 127 |
-| C | C1..C118 | 118 |
-| U | U1..U14 | 14 |
-| Q | Q1..Q9 | 9 |
-| DZ | DZ1..DZ3 | 3 |
-| D | D1..D13 | 13 |
-| L | L1..L5 | 5 |
+| R | R1..R127 | 120（R4..R10 已删） |
+| C | C1..C131 | 119（C73/C76/C79..C82 已删；C119..C131 新增） |
+| U | U1..U16 | 16 |
+| Q | Q1..Q9 | 4（Q2..Q6 已删） |
+| DZ | DZ1..DZ1 | 1（DZ2/DZ3 已删） |
+| D | D1..D14 | 14 |
+| L | L1..L6 | 6 |
 | FB | FB1..FB3 | 3 |
 | F | F1..F1 | 1 |
 | PTC | PTC1..PTC6 | 6 |
-| J | J1..J33 | 33 |
-| SW | SW1..SW4 | 4 |
-| LED | LED1..LED1 | 1 |
+| J | J1..J34 | 33（J2 已删，J34 新增） |
+| SW | SW2..SW4 | 3 |
+| LED | LED1..LED2 | 2 |
 | Y | Y1..Y2 | 2 |
 | TP | TP1..TP4 | 4 |
 
@@ -32,11 +84,10 @@ Total: **343** components (1:1 with `Lumi_MainBoard_V1.0_Rev21_Final_BOM.csv` �
 |---|---|---|---|
 | J1 | J2 | KF301_2P | XY301V-A-5.0-2P |
 | F1 | F1 | F_10A | 保险丝夹保险丝座5X20mm |
-| Q1 | Q1 | Q_PMOS | AOD4185 |
+| Q1 | Q1 | Q_PMOS | AOD4185(UMW) · C5346822 |
 | DZ1 | DZ1 | DZ_12V | BZT52C12S |
 | R1 | R_PG1 | R_100K | 0603WAF1003T5E |
 | R2 | R_SHUNT | R_SHUNT | 5mΩ |
-| SW1 | S1_SW | KF301_2P | XY301V-A-5.0-2P |
 | D1 | D1 | TVS_15V | SMBJ15A |
 | C1 | C_BULK1 | C_470U | 贴片电解电容470UF_35V_+80%/-20%_CE-08SMD |
 | C2 | C_BULK2 | C_470U | 贴片电解电容470UF_35V_+80%/-20%_CE-08SMD |
@@ -44,22 +95,32 @@ Total: **343** components (1:1 with `Lumi_MainBoard_V1.0_Rev21_Final_BOM.csv` �
 | U2 | U7 | U_INA226 | INA226AIDGSR |
 | R3 | R_INA_ALT | R_10K | 10kΩ |
 | C3 | C_INA | C_100NF | CC0603KRX7R9BB104 |
-| J2 | J_CHG_SW | KF301_3P | XY301V-A-5.0-3P |
-| Q2 | Q_CHG1 | Q_PMOS | AOD4185 |
-| Q3 | Q_CHG2 | Q_PMOS | AOD4185 |
-| DZ2 | DZ_CHG | DZ_12V | BZT52C12S |
-| R4 | R_CG_PD | R_100K | 0603WAF1003T5E |
-| Q4 | Q_CHG_PNP | Q_3906 | MMBT3906 |
-| R5 | R_CP_PU | R_100K | 0603WAF1003T5E |
-| R6 | R_CP_B | R_10K | 10kΩ |
-| Q5 | Q_CHG_N | Q_2N7002 | 2N7002 |
-| R7 | R_CO_PD | R_100K | 0603WAF1003T5E |
-| R8 | R_CDET1 | R_22K | 22kΩ |
-| R9 | R_CDET2 | R_100K | 0603WAF1003T5E |
-| C4 | C_CDET | C_100NF | CC0603KRX7R9BB104 |
-| DZ3 | DZ_CDET | DZ_12V | BZT52C12S |
-| Q6 | Q_CDET | Q_2N7002 | 2N7002 |
-| R10 | R_CDET_PU | R_10K | 10kΩ |
+| J34 | — | TYPE-C-CHG | TYPE-C-31-M-12 · C165948（16P，2026-12-25 新装） |
+| D14 | — | TVS_24V | SMBJ24A · C356754（VBUS 钳位） |
+| U16 | — | HUSB238 | HUSB238 · C7471904（PD 取诱） |
+| U15 | — | BQ25798 | BQ25798RQMR · C2876593（降压/升压 3S/45W） |
+| L6 | — | L_2R2 | FXL0630-2R2-M · C167218（2.2uH，SW1/SW2） |
+| LED2 | — | CHG_LED | GREEN 0603 · C72043（CHG_STAT） |
+| R121 | — | R_13K7 | 13.7kΩ · C22793（PROG=3S/750kHz） |
+| R122 | — | R_10K | 10kΩ · C25804（REGN→TS） |
+| R123 | — | R_10K | 10kΩ · C25804（TS→GND） |
+| R124 | — | R_10K | 10kΩ · C25804（REGN→ILIM_HIZ） |
+| R125 | — | R_10K | 10kΩ · C25804（CE#→GND） |
+| R126 | — | R_10K | 10kΩ · C25804（+3V3→INT#） |
+| R127 | — | R_2K2 | 2.2kΩ · C4190（REGN→LED2.A） |
+| C119 | — | C_47NF_50V | 47nF/50V · C1622（BTST1-SW1） |
+| C120 | — | C_47NF_50V | 47nF/50V · C1622（BTST2-SW2） |
+| C121 | — | C_4U7_25V | 4.7µF/25V · C1779（REGN） |
+| C122 | — | C_1U_50V | 1µF/50V · C28323（VBUS） |
+| C123 | — | C_1U_50V | 1µF/50V · C28323（VBUS） |
+| C124 | — | C_10U_50V | 10µF/50V · C440198（PMID） |
+| C125 | — | C_10U_50V | 10µF/50V · C440198（PMID） |
+| C126 | — | C_100NF | 100nF · C14663（PMID） |
+| C127 | — | C_10U_25V | 10µF/25V · C15850（SYS_PWR） |
+| C128 | — | C_10U_25V | 10µF/25V · C15850（SYS_PWR） |
+| C129 | — | C_100NF | 100nF · C14663（SYS_PWR） |
+| C130 | — | C_10U_25V | 10µF/25V · C15850（VBAT_3S） |
+| C131 | — | C_100NF | 100nF · C14663（VBAT_3S） |
 | U3 | U6 | U_54302 | TPS54302DDCR |
 | C5 | C_IN4A | C_10UF_0805 | 10uF |
 | C6 | C_IN4B | C_100NF | CC0603KRX7R9BB104 |
@@ -264,21 +325,15 @@ Total: **343** components (1:1 with `Lumi_MainBoard_V1.0_Rev21_Final_BOM.csv` �
 | R76 | R_DAC_DIN | R_22R | 22Ω |
 | R77 | R_DAC_BCK | R_22R | 22Ω |
 | C72 | C_AC_L | C_1UF | 1uF |
-| R78 | R_SUM_L | R_1K | 1kΩ |
-| C73 | C_AC_R | C_1UF | 1uF |
-| R79 | R_SUM_R | R_1K | 1kΩ |
-| FB1 | FB_AMP | FB_3A | BLM21PG121SN1D |
-| C74 | C_AMP_BULK | C_220UF | 220uF/25V-SMT |
-| C75 | C_AMP_100N1 | C_100NF | CC0603KRX7R9BB104 |
-| C76 | C_AMP_100N2 | C_100NF | CC0603KRX7R9BB104 |
-| U11 | U9 | U9_CS8673E | CS8673E |
-| C77 | C_GVDD | C_1UF | 1uF |
-| C78 | C_AC_N | C_1UF | 1uF |
-| J22 | J12 | J_SPK_2P | XH2.54-2PIN-直针 |
-| C79 | C_BSPL | C_100NF | CC0603KRX7R9BB104 |
-| C80 | C_BSNL | C_100NF | CC0603KRX7R9BB104 |
-| C81 | C_BSNR | C_100NF | CC0603KRX7R9BB104 |
-| C82 | C_BSPR | C_100NF | CC0603KRX7R9BB104 |
+| R78 | R_INP_SER | R_100K | 100kΩ · C25803（原 R_SUM_L 1kΩ 换型） |
+| R79 | R_INN_BIAS | R_100K | 100kΩ · C25803（原 R_SUM_R 1kΩ 换型） |
+| FB1 | FB_AMP | FB_3A | BLM21PG121SN1D（入网改 +5V0_CLEAN→AMP_5V） |
+| C74 | C_AMP_BULK | C_220UF | 220uF/25V-SMT（入网改 AMP_5V） |
+| C75 | C_AMP_100N1 | C_100NF | CC0603KRX7R9BB104（入网改 AMP_5V） |
+| U11 | U9 | U11_NS4150B | NS4150B · C189961 |
+| C77 | C_BYPASS | C_1UF | 1uF（原 C_GVDD 改接 U11.2 Bypass） |
+| C78 | C_AC_N | C_1UF | 1uF（改接 AGND→R79→INN 偏置） |
+| J22 | J12 | J_SPK_MX125 | A1251WV-S-2P (MX1.25-2P 立贴) · C225104 |
 | J23 | J18 | J_HDR6P | XH2.54*6P_直插 |
 | C83 | C_MIC_10U | C_10UF_0805 | 10uF |
 | C84 | C_MIC_100N | C_100NF | CC0603KRX7R9BB104 |
@@ -288,6 +343,8 @@ Total: **343** components (1:1 with `Lumi_MainBoard_V1.0_Rev21_Final_BOM.csv` �
 | R83 | R_AEC_LB | R_22R | 22Ω |
 | R84 | R_MUTE_S | R_100R | 100Ω |
 | R85 | R_MUTE_PD | R_10K | 10kΩ |
+
+> 2026-12-24：C73 / C76 / C79 / C80 / C81 / C82 六电容已随 CS8673E→NS4150B 换代删除（表中不再列出）。
 
 ## 05_Camera_Display
 
