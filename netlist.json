@@ -526,7 +526,7 @@
                 "3": {
                     "name": "Alert",
                     "number": "3",
-                    "net": "$1N1460",
+                    "net": "INA226_ALERT_N",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -649,7 +649,7 @@
                 "1": {
                     "name": "1",
                     "number": "1",
-                    "net": "$1N1460",
+                    "net": "INA226_ALERT_N",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -8104,7 +8104,7 @@
                 "108": {
                     "name": "108",
                     "number": "108",
-                    "net": "BUMP_R",
+                    "net": "",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -8204,7 +8204,7 @@
                 "118": {
                     "name": "118",
                     "number": "118",
-                    "net": "BUMP_L",
+                    "net": "",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -8274,7 +8274,7 @@
                 "125": {
                     "name": "125",
                     "number": "125",
-                    "net": "KEY_LEFT",
+                    "net": "INA226_ALERT_N",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -8284,7 +8284,7 @@
                 "126": {
                     "name": "126",
                     "number": "126",
-                    "net": "KEY_RIGHT",
+                    "net": "",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -11796,7 +11796,7 @@
                 "4": {
                     "name": "4",
                     "number": "4",
-                    "net": "GP2",
+                    "net": "PCA9685_SDA",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -11806,7 +11806,7 @@
                 "5": {
                     "name": "5",
                     "number": "5",
-                    "net": "GP3",
+                    "net": "PCA9685_SCL",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -11856,7 +11856,7 @@
                 "10": {
                     "name": "10",
                     "number": "10",
-                    "net": "GP7",
+                    "net": "BUMP_L",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -11916,7 +11916,7 @@
                 "1": {
                     "name": "1",
                     "number": "1",
-                    "net": "GP8",
+                    "net": "BUMP_R",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -11926,7 +11926,7 @@
                 "2": {
                     "name": "2",
                     "number": "2",
-                    "net": "GP9",
+                    "net": "KEY_LEFT",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -11946,7 +11946,7 @@
                 "4": {
                     "name": "4",
                     "number": "4",
-                    "net": "GP10",
+                    "net": "KEY_RIGHT",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -11956,7 +11956,7 @@
                 "5": {
                     "name": "5",
                     "number": "5",
-                    "net": "GP11",
+                    "net": "PCA9685_OE_N",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -11966,7 +11966,7 @@
                 "6": {
                     "name": "6",
                     "number": "6",
-                    "net": "GP12",
+                    "net": "PICO_EXT_SDA",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -11976,7 +11976,7 @@
                 "7": {
                     "name": "7",
                     "number": "7",
-                    "net": "GP13",
+                    "net": "PICO_EXT_SCL",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -13470,7 +13470,7 @@
                 "2": {
                     "name": "2",
                     "number": "2",
-                    "net": "GP2",
+                    "net": "SERVO_PWM0",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -13616,7 +13616,7 @@
                 "2": {
                     "name": "2",
                     "number": "2",
-                    "net": "GP3",
+                    "net": "SERVO_PWM1",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -13762,7 +13762,7 @@
                 "2": {
                     "name": "2",
                     "number": "2",
-                    "net": "GP7",
+                    "net": "SERVO_PWM2",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -13908,7 +13908,7 @@
                 "2": {
                     "name": "2",
                     "number": "2",
-                    "net": "GP8",
+                    "net": "SERVO_PWM3",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -14054,7 +14054,7 @@
                 "2": {
                     "name": "2",
                     "number": "2",
-                    "net": "GP9",
+                    "net": "SERVO_PWM4",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -14200,7 +14200,7 @@
                 "2": {
                     "name": "2",
                     "number": "2",
-                    "net": "GP10",
+                    "net": "SERVO_PWM5",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -14346,7 +14346,7 @@
                 "2": {
                     "name": "2",
                     "number": "2",
-                    "net": "GP11",
+                    "net": "SERVO_PWM6",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -14492,7 +14492,7 @@
                 "2": {
                     "name": "2",
                     "number": "2",
-                    "net": "GP12",
+                    "net": "SERVO_PWM7",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -14638,7 +14638,7 @@
                 "2": {
                     "name": "2",
                     "number": "2",
-                    "net": "GP13",
+                    "net": "SERVO_PWM8",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -17068,7 +17068,7 @@
                 "2": {
                     "name": "2",
                     "number": "2",
-                    "net": "+3V3",
+                    "net": "PICO_3V3",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -17131,7 +17131,7 @@
                 "2": {
                     "name": "2",
                     "number": "2",
-                    "net": "+3V3",
+                    "net": "PICO_3V3",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -18511,6 +18511,750 @@
                     "pinDifferentialPairClass": "",
                     "props": {
                         "Pin Number": "5"
+                    }
+                }
+            }
+        },
+        "gge3033": {
+            "props": {
+                "Unique ID": "gge3033",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "09fbc3ca0c634a0c",
+                "Footprint": "eaaffbe43aa7a899",
+                "PCB Layer": "Default",
+                "Symbol": "07b7e91c313042fc",
+                "Designator": "U17",
+                "LCSC Part Name": "16通道、12位PWM Fm+ I2C总线LED控制器",
+                "Supplier Part": "C2678753",
+                "Manufacturer": "NXP(恩智浦)",
+                "Manufacturer Part": "PCA9685PW,118",
+                "Supplier Footprint": "TSSOP-28",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://www.nxp.com.cn/docs/en/data-sheet/PCA9685.pdf",
+                "Supplier": "LCSC",
+                "3D Model": "2653d05941624065b56b5b4ae8ee5d77|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "TSSOP-28_L9.7-W4.4-H1.0-LS6.4-P0.65",
+                "3D Model Transform": "251.969,381.89,0,0,0,0,-0.001,0,0",
+                "Type": "-",
+                "Voltage - Input(DC)": "2.3V~5.5V",
+                "Frequency - Switching": "100kHz~1MHz",
+                "Number of Channels": "16",
+                "Output Voltage": "5.5V",
+                "Output Current": "25mA",
+                "Dimming": "PWM",
+                "Features": "-",
+                "Operating temperature": "-40℃~+85℃",
+                "Switch Tube (Built-In/External)": "内置",
+                "Name": "={Manufacturer Part}",
+                "Description": "类型:-;工作电压(DC):2.3V~5.5V;开关频率:100kHz~1MHz;通道数:16;输出电压:5.5V;输出电流:25mA;调光:PWM;",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$3I1399",
+                "DeviceName": "PCA9685PW,118",
+                "FootprintName": "TSSOP-28_L9.7-W4.4-P0.65-LS6.4-TL"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "A0",
+                    "number": "1",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "A1",
+                    "number": "2",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                },
+                "3": {
+                    "name": "A2",
+                    "number": "3",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "3"
+                    }
+                },
+                "4": {
+                    "name": "A3",
+                    "number": "4",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "4"
+                    }
+                },
+                "5": {
+                    "name": "A4",
+                    "number": "5",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "5"
+                    }
+                },
+                "6": {
+                    "name": "LED0",
+                    "number": "6",
+                    "net": "SERVO_PWM0",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "6"
+                    }
+                },
+                "7": {
+                    "name": "LED1",
+                    "number": "7",
+                    "net": "SERVO_PWM1",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "7"
+                    }
+                },
+                "8": {
+                    "name": "LED2",
+                    "number": "8",
+                    "net": "SERVO_PWM2",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "8"
+                    }
+                },
+                "9": {
+                    "name": "LED3",
+                    "number": "9",
+                    "net": "SERVO_PWM3",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "9"
+                    }
+                },
+                "10": {
+                    "name": "LED4",
+                    "number": "10",
+                    "net": "SERVO_PWM4",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "10"
+                    }
+                },
+                "11": {
+                    "name": "LED5",
+                    "number": "11",
+                    "net": "SERVO_PWM5",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "11"
+                    }
+                },
+                "12": {
+                    "name": "LED6",
+                    "number": "12",
+                    "net": "SERVO_PWM6",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "12"
+                    }
+                },
+                "13": {
+                    "name": "LED7",
+                    "number": "13",
+                    "net": "SERVO_PWM7",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "13"
+                    }
+                },
+                "14": {
+                    "name": "VSS",
+                    "number": "14",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "14"
+                    }
+                },
+                "15": {
+                    "name": "LED8",
+                    "number": "15",
+                    "net": "SERVO_PWM8",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "15"
+                    }
+                },
+                "16": {
+                    "name": "LED9",
+                    "number": "16",
+                    "net": "PCA_LED9",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "16"
+                    }
+                },
+                "17": {
+                    "name": "LED10",
+                    "number": "17",
+                    "net": "PCA_LED10",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "17"
+                    }
+                },
+                "18": {
+                    "name": "LED11",
+                    "number": "18",
+                    "net": "PCA_LED11",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "18"
+                    }
+                },
+                "19": {
+                    "name": "LED12",
+                    "number": "19",
+                    "net": "PCA_LED12",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "19"
+                    }
+                },
+                "20": {
+                    "name": "LED13",
+                    "number": "20",
+                    "net": "PCA_LED13",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "20"
+                    }
+                },
+                "21": {
+                    "name": "LED14",
+                    "number": "21",
+                    "net": "PCA_LED14",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "21"
+                    }
+                },
+                "22": {
+                    "name": "LED15",
+                    "number": "22",
+                    "net": "PCA_LED15",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "22"
+                    }
+                },
+                "23": {
+                    "name": "OE#",
+                    "number": "23",
+                    "net": "PCA9685_OE_N",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "23"
+                    }
+                },
+                "24": {
+                    "name": "A5",
+                    "number": "24",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "24"
+                    }
+                },
+                "25": {
+                    "name": "EXTCLK",
+                    "number": "25",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "25"
+                    }
+                },
+                "26": {
+                    "name": "SCL",
+                    "number": "26",
+                    "net": "PCA9685_SCL",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "26"
+                    }
+                },
+                "27": {
+                    "name": "SDA",
+                    "number": "27",
+                    "net": "PCA9685_SDA",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "27"
+                    }
+                },
+                "28": {
+                    "name": "VDD",
+                    "number": "28",
+                    "net": "PICO_3V3",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "28"
+                    }
+                }
+            }
+        },
+        "gge3034": {
+            "props": {
+                "Unique ID": "gge3034",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "9c2b94ff74ffdd42",
+                "Footprint": "2493123ea579e021",
+                "PCB Layer": "Default",
+                "Name": "={Manufacturer Part}",
+                "Designator": "J38",
+                "Symbol": "478e138e6fa14484",
+                "LCSC Part Name": "2x6P 间距:2.54mm 方针 直插",
+                "Supplier Part": "C492423",
+                "Manufacturer": "XFCN(兴飞)",
+                "Manufacturer Part": "PZ254V-12-12P",
+                "Supplier Footprint": "插件,P=2.54mm",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/PZ254V-12-12P/502979.html",
+                "Supplier": "LCSC",
+                "Pin Structure": "2x6P",
+                "Pitch": "2.54mm",
+                "Row Spacing": "2.54mm",
+                "Circluar Pins/Square Pins": "方针",
+                "Mounting Type": "直插",
+                "Number of Rows": "双排",
+                "Number of Pins": "12P",
+                "Current Rating": "-",
+                "Voltage Rating (Max)": "-",
+                "Length of Mating Pin": "6mm",
+                "Insulation Height": "2.5mm",
+                "Length of End Connection Pin": "3mm",
+                "Contact Material": "黄铜",
+                "Contact Plating": "-",
+                "Operating Temperature": "-40℃~+105℃",
+                "Color": "黑色",
+                "Description": "插针结构:2x6P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装方式:直插;排数:双排;总PIN位数:12P;额定电流:-;额定电压:-;配合针长度:6mm;塑高:2.5mm;端接针长度:3mm;触头材质:黄铜;触头镀层:-;工作温度:-40℃~+105℃;工作温度:-40℃~+105℃;颜色:黑色;",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$3I1400",
+                "DeviceName": "PZ254V-12-12P",
+                "FootprintName": "HDR-TH_12P-P2.54-V-M-R2-C6-S2.54_TIN"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "PICO_3V3",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                },
+                "3": {
+                    "name": "3",
+                    "number": "3",
+                    "net": "PICO_EXT_SDA",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "3"
+                    }
+                },
+                "4": {
+                    "name": "4",
+                    "number": "4",
+                    "net": "PICO_EXT_SCL",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "4"
+                    }
+                },
+                "5": {
+                    "name": "5",
+                    "number": "5",
+                    "net": "PCA_LED9",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "5"
+                    }
+                },
+                "6": {
+                    "name": "6",
+                    "number": "6",
+                    "net": "PCA_LED10",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "6"
+                    }
+                },
+                "7": {
+                    "name": "7",
+                    "number": "7",
+                    "net": "PCA_LED11",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "7"
+                    }
+                },
+                "8": {
+                    "name": "8",
+                    "number": "8",
+                    "net": "PCA_LED12",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "8"
+                    }
+                },
+                "9": {
+                    "name": "9",
+                    "number": "9",
+                    "net": "PCA_LED13",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "9"
+                    }
+                },
+                "10": {
+                    "name": "10",
+                    "number": "10",
+                    "net": "PCA_LED14",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "10"
+                    }
+                },
+                "11": {
+                    "name": "11",
+                    "number": "11",
+                    "net": "PCA_LED15",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "11"
+                    }
+                },
+                "12": {
+                    "name": "12",
+                    "number": "12",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "12"
+                    }
+                }
+            }
+        },
+        "gge3035": {
+            "props": {
+                "Unique ID": "gge3035",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "b4c9a626fbefd694",
+                "Footprint": "9507b0a602744553",
+                "PCB Layer": "Default",
+                "Name": "={Value}",
+                "Designator": "C143",
+                "Symbol": "3aca8bb3926cdf9e",
+                "LCSC Part Name": "100nF ±10% 50V",
+                "Supplier Part": "C14663",
+                "Manufacturer": "YAGEO(国巨)",
+                "Manufacturer Part": "CC0603KRX7R9BB104",
+                "Supplier Footprint": "0603",
+                "JLCPCB Part Class": "Basic Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/CC0603KRX7R9BB104/15331.html",
+                "Supplier": "LCSC",
+                "3D Model": "ac125912035d415993ca9572d50418b1",
+                "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+                "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+                "Value": "100nF",
+                "Tolerance": "±10%",
+                "Voltage Rating": "50V",
+                "Temperature Coefficient": "X7R",
+                "Description": "容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$3I1401",
+                "DeviceName": "CC0603KRX7R9BB104",
+                "FootprintName": "C0603"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "PICO_3V3",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge3036": {
+            "props": {
+                "Unique ID": "gge3036",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "28a851b866d39b1e",
+                "Footprint": "6312f00a0253a088",
+                "PCB Layer": "Default",
+                "Symbol": "6befd4494df7d317",
+                "Designator": "R143",
+                "LCSC Part Name": "厚膜电阻 4.7kΩ ±1%",
+                "Supplier Part": "C23162",
+                "Manufacturer": "UNI-ROYAL(厚声)",
+                "Manufacturer Part": "0603WAF4701T5E",
+                "Supplier Footprint": "0603",
+                "JLCPCB Part Class": "Basic Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF4701T5E/23889.html",
+                "Supplier": "LCSC",
+                "3D Model": "fc143cca1e79419f9cd78b61e9279f08",
+                "3D Model Title": "R0603",
+                "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+                "Type": "厚膜电阻",
+                "Value": "4.7kΩ",
+                "Tolerance": "±1%",
+                "Power(Watts)": "100mW",
+                "Voltage-Supply(Max)": "75V",
+                "Temperature Coefficient": "±100ppm/℃",
+                "Operating Temperature": "-55℃~+155℃",
+                "Name": "={Value}",
+                "Description": "电阻类型:厚膜电阻;阻值:4.7kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$3I1402",
+                "DeviceName": "0603WAF4701T5E",
+                "FootprintName": "R0603"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "PICO_3V3",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "PCA9685_SDA",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge3037": {
+            "props": {
+                "Unique ID": "gge3037",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "28a851b866d39b1e",
+                "Footprint": "6312f00a0253a088",
+                "PCB Layer": "Default",
+                "Symbol": "6befd4494df7d317",
+                "Designator": "R144",
+                "LCSC Part Name": "厚膜电阻 4.7kΩ ±1%",
+                "Supplier Part": "C23162",
+                "Manufacturer": "UNI-ROYAL(厚声)",
+                "Manufacturer Part": "0603WAF4701T5E",
+                "Supplier Footprint": "0603",
+                "JLCPCB Part Class": "Basic Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF4701T5E/23889.html",
+                "Supplier": "LCSC",
+                "3D Model": "fc143cca1e79419f9cd78b61e9279f08",
+                "3D Model Title": "R0603",
+                "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+                "Type": "厚膜电阻",
+                "Value": "4.7kΩ",
+                "Tolerance": "±1%",
+                "Power(Watts)": "100mW",
+                "Voltage-Supply(Max)": "75V",
+                "Temperature Coefficient": "±100ppm/℃",
+                "Operating Temperature": "-55℃~+155℃",
+                "Name": "={Value}",
+                "Description": "电阻类型:厚膜电阻;阻值:4.7kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$3I1403",
+                "DeviceName": "0603WAF4701T5E",
+                "FootprintName": "R0603"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "PICO_3V3",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "PCA9685_SCL",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge3038": {
+            "props": {
+                "Unique ID": "gge3038",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "952f1bd203b8113e",
+                "Footprint": "6312f00a0253a088",
+                "PCB Layer": "Default",
+                "Symbol": "c2067c9954e76818",
+                "Designator": "R145",
+                "LCSC Part Name": "厚膜电阻 10kΩ ±1% 100mW",
+                "Supplier Part": "C25804",
+                "Manufacturer": "UNI-ROYAL(厚声)",
+                "Manufacturer Part": "0603WAF1002T5E",
+                "Supplier Footprint": "0603",
+                "JLCPCB Part Class": "Basic Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html",
+                "Supplier": "LCSC",
+                "3D Model": "fc143cca1e79419f9cd78b61e9279f08",
+                "3D Model Title": "R0603",
+                "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+                "Type": "厚膜电阻",
+                "Value": "10kΩ",
+                "Tolerance": "±1%",
+                "Power(Watts)": "100mW",
+                "Voltage-Supply(Max)": "75V",
+                "Temperature Coefficient": "±100ppm/℃",
+                "Operating Temperature": "-55℃~+155℃",
+                "Name": "={Value}",
+                "Description": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$3I1404",
+                "DeviceName": "0603WAF1002T5E",
+                "FootprintName": "R0603"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "PICO_3V3",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "PCA9685_OE_N",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
                     }
                 }
             }
@@ -27772,7 +28516,7 @@
                 "1": {
                     "name": "1",
                     "number": "1",
-                    "net": "+3V3",
+                    "net": "PICO_3V3",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -27845,7 +28589,7 @@
                 "2": {
                     "name": "2",
                     "number": "2",
-                    "net": "+3V3",
+                    "net": "PICO_3V3",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -27908,7 +28652,7 @@
                 "2": {
                     "name": "2",
                     "number": "2",
-                    "net": "+3V3",
+                    "net": "PICO_3V3",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -30069,12 +30813,6 @@
                     "TrackPhysics": ""
                 }
             },
-            "$1N1460": {
-                "net": "$1N1460",
-                "ruleMap": {
-                    "TrackPhysics": ""
-                }
-            },
             "I2C5_SDA": {
                 "net": "I2C5_SDA",
                 "ruleMap": {
@@ -30363,6 +31101,12 @@
                     "TrackPhysics": ""
                 }
             },
+            "INA226_ALERT_N": {
+                "net": "INA226_ALERT_N",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
             "USB_HOST_DP": {
                 "net": "USB_HOST_DP",
                 "ruleMap": {
@@ -30465,32 +31209,8 @@
                     "TrackPhysics": ""
                 }
             },
-            "BUMP_R": {
-                "net": "BUMP_R",
-                "ruleMap": {
-                    "TrackPhysics": ""
-                }
-            },
-            "BUMP_L": {
-                "net": "BUMP_L",
-                "ruleMap": {
-                    "TrackPhysics": ""
-                }
-            },
             "AMP_SD_MUTE": {
                 "net": "AMP_SD_MUTE",
-                "ruleMap": {
-                    "TrackPhysics": ""
-                }
-            },
-            "KEY_LEFT": {
-                "net": "KEY_LEFT",
-                "ruleMap": {
-                    "TrackPhysics": ""
-                }
-            },
-            "KEY_RIGHT": {
-                "net": "KEY_RIGHT",
                 "ruleMap": {
                     "TrackPhysics": ""
                 }
@@ -30963,18 +31683,6 @@
                     "TrackPhysics": ""
                 }
             },
-            "GP2": {
-                "net": "GP2",
-                "ruleMap": {
-                    "TrackPhysics": ""
-                }
-            },
-            "GP3": {
-                "net": "GP3",
-                "ruleMap": {
-                    "TrackPhysics": ""
-                }
-            },
             "GP4": {
                 "net": "GP4",
                 "ruleMap": {
@@ -30989,48 +31697,6 @@
             },
             "GP6": {
                 "net": "GP6",
-                "ruleMap": {
-                    "TrackPhysics": ""
-                }
-            },
-            "GP7": {
-                "net": "GP7",
-                "ruleMap": {
-                    "TrackPhysics": ""
-                }
-            },
-            "GP8": {
-                "net": "GP8",
-                "ruleMap": {
-                    "TrackPhysics": ""
-                }
-            },
-            "GP9": {
-                "net": "GP9",
-                "ruleMap": {
-                    "TrackPhysics": ""
-                }
-            },
-            "GP10": {
-                "net": "GP10",
-                "ruleMap": {
-                    "TrackPhysics": ""
-                }
-            },
-            "GP11": {
-                "net": "GP11",
-                "ruleMap": {
-                    "TrackPhysics": ""
-                }
-            },
-            "GP12": {
-                "net": "GP12",
-                "ruleMap": {
-                    "TrackPhysics": ""
-                }
-            },
-            "GP13": {
-                "net": "GP13",
                 "ruleMap": {
                     "TrackPhysics": ""
                 }
@@ -31275,6 +31941,12 @@
                     "TrackPhysics": ""
                 }
             },
+            "KEY_LEFT": {
+                "net": "KEY_LEFT",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
             "MOT_R_FG": {
                 "net": "MOT_R_FG",
                 "ruleMap": {
@@ -31283,6 +31955,12 @@
             },
             "MOT_R_PWM": {
                 "net": "MOT_R_PWM",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "KEY_RIGHT": {
+                "net": "KEY_RIGHT",
                 "ruleMap": {
                     "TrackPhysics": ""
                 }
@@ -31301,6 +31979,144 @@
             },
             "$3N2035": {
                 "net": "$3N2035",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "SERVO_PWM7": {
+                "net": "SERVO_PWM7",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "SERVO_PWM6": {
+                "net": "SERVO_PWM6",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "SERVO_PWM5": {
+                "net": "SERVO_PWM5",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "SERVO_PWM4": {
+                "net": "SERVO_PWM4",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "SERVO_PWM3": {
+                "net": "SERVO_PWM3",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "SERVO_PWM2": {
+                "net": "SERVO_PWM2",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "SERVO_PWM1": {
+                "net": "SERVO_PWM1",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "SERVO_PWM0": {
+                "net": "SERVO_PWM0",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "SERVO_PWM8": {
+                "net": "SERVO_PWM8",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "PCA_LED9": {
+                "net": "PCA_LED9",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "PCA_LED10": {
+                "net": "PCA_LED10",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "PCA_LED11": {
+                "net": "PCA_LED11",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "PCA_LED12": {
+                "net": "PCA_LED12",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "PCA_LED13": {
+                "net": "PCA_LED13",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "PCA_LED14": {
+                "net": "PCA_LED14",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "PCA_LED15": {
+                "net": "PCA_LED15",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "PCA9685_OE_N": {
+                "net": "PCA9685_OE_N",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "PCA9685_SCL": {
+                "net": "PCA9685_SCL",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "PCA9685_SDA": {
+                "net": "PCA9685_SDA",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "PICO_EXT_SDA": {
+                "net": "PICO_EXT_SDA",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "PICO_EXT_SCL": {
+                "net": "PICO_EXT_SCL",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "BUMP_L": {
+                "net": "BUMP_L",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "BUMP_R": {
+                "net": "BUMP_R",
                 "ruleMap": {
                     "TrackPhysics": ""
                 }
