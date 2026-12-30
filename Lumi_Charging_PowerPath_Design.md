@@ -1,3 +1,5 @@
+> ⚠️ **[已废弃历史方案]** 本文档描述的是旧版 `SC8886 + CH224Q` 充电架构，已于 Rev 2.2 起废弃。现行冻结设计为 **`BQ25798 + HUSB238`（`15V/3A = 45W`）**，请以 [Lumi_Carrier_Board_Design.md](file:///D:/workspace/project/lumi/docs/Lumi_Carrier_Board_Design.md)（Rev 2.6）与导出网表为准。
+
 # Lumi 核心载板充电与 NVDC 功率路径系统设计方案
 
 | 项目 | 内容 |
