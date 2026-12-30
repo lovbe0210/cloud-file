@@ -7864,7 +7864,7 @@
                 "78": {
                     "name": "78",
                     "number": "78",
-                    "net": "",
+                    "net": "MIPI_CSI_PWDN1",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -7934,7 +7934,7 @@
                 "85": {
                     "name": "85",
                     "number": "85",
-                    "net": "MIPI_CSI_PWDN1",
+                    "net": "",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -18772,7 +18772,7 @@
                 "16": {
                     "name": "LED9",
                     "number": "16",
-                    "net": "PCA_LED9",
+                    "net": "PCA_PWM9",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -18782,7 +18782,7 @@
                 "17": {
                     "name": "LED10",
                     "number": "17",
-                    "net": "PCA_LED10",
+                    "net": "PCA_PWM10",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -18792,7 +18792,7 @@
                 "18": {
                     "name": "LED11",
                     "number": "18",
-                    "net": "PCA_LED11",
+                    "net": "PCA_PWM11",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -18802,7 +18802,7 @@
                 "19": {
                     "name": "LED12",
                     "number": "19",
-                    "net": "PCA_LED12",
+                    "net": "PCA_PWM12",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -18812,7 +18812,7 @@
                 "20": {
                     "name": "LED13",
                     "number": "20",
-                    "net": "PCA_LED13",
+                    "net": "PCA_PWM13",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -18822,7 +18822,7 @@
                 "21": {
                     "name": "LED14",
                     "number": "21",
-                    "net": "PCA_LED14",
+                    "net": "PCA_PWM14",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -18832,7 +18832,7 @@
                 "22": {
                     "name": "LED15",
                     "number": "22",
-                    "net": "PCA_LED15",
+                    "net": "PCA_PWM15",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -18991,7 +18991,7 @@
                 "5": {
                     "name": "5",
                     "number": "5",
-                    "net": "PCA_LED9",
+                    "net": "PCA_PWM9",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -19001,7 +19001,7 @@
                 "6": {
                     "name": "6",
                     "number": "6",
-                    "net": "PCA_LED10",
+                    "net": "PCA_PWM10",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -19011,7 +19011,7 @@
                 "7": {
                     "name": "7",
                     "number": "7",
-                    "net": "PCA_LED11",
+                    "net": "PCA_PWM11",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -19021,7 +19021,7 @@
                 "8": {
                     "name": "8",
                     "number": "8",
-                    "net": "PCA_LED12",
+                    "net": "PCA_PWM12",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -19031,7 +19031,7 @@
                 "9": {
                     "name": "9",
                     "number": "9",
-                    "net": "PCA_LED13",
+                    "net": "PCA_PWM13",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -19041,7 +19041,7 @@
                 "10": {
                     "name": "10",
                     "number": "10",
-                    "net": "PCA_LED14",
+                    "net": "PCA_PWM14",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -19051,7 +19051,7 @@
                 "11": {
                     "name": "11",
                     "number": "11",
-                    "net": "PCA_LED15",
+                    "net": "PCA_PWM15",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -31749,12 +31749,6 @@
                     "TrackPhysics": ""
                 }
             },
-            "MIPI_CSI_PWDN1": {
-                "net": "MIPI_CSI_PWDN1",
-                "ruleMap": {
-                    "TrackPhysics": ""
-                }
-            },
             "I2C3_SCL_M1": {
                 "net": "I2C3_SCL_M1",
                 "ruleMap": {
@@ -31853,6 +31847,12 @@
             },
             "VCC1V8_DOVDD": {
                 "net": "VCC1V8_DOVDD",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "MIPI_CSI_PWDN1": {
+                "net": "MIPI_CSI_PWDN1",
                 "ruleMap": {
                     "TrackPhysics": ""
                 }
@@ -32223,48 +32223,6 @@
                     "TrackPhysics": ""
                 }
             },
-            "PCA_LED9": {
-                "net": "PCA_LED9",
-                "ruleMap": {
-                    "TrackPhysics": ""
-                }
-            },
-            "PCA_LED10": {
-                "net": "PCA_LED10",
-                "ruleMap": {
-                    "TrackPhysics": ""
-                }
-            },
-            "PCA_LED11": {
-                "net": "PCA_LED11",
-                "ruleMap": {
-                    "TrackPhysics": ""
-                }
-            },
-            "PCA_LED12": {
-                "net": "PCA_LED12",
-                "ruleMap": {
-                    "TrackPhysics": ""
-                }
-            },
-            "PCA_LED13": {
-                "net": "PCA_LED13",
-                "ruleMap": {
-                    "TrackPhysics": ""
-                }
-            },
-            "PCA_LED14": {
-                "net": "PCA_LED14",
-                "ruleMap": {
-                    "TrackPhysics": ""
-                }
-            },
-            "PCA_LED15": {
-                "net": "PCA_LED15",
-                "ruleMap": {
-                    "TrackPhysics": ""
-                }
-            },
             "PCA9685_OE_N": {
                 "net": "PCA9685_OE_N",
                 "ruleMap": {
@@ -32303,6 +32261,48 @@
             },
             "BUMP_R": {
                 "net": "BUMP_R",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "PCA_PWM9": {
+                "net": "PCA_PWM9",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "PCA_PWM10": {
+                "net": "PCA_PWM10",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "PCA_PWM11": {
+                "net": "PCA_PWM11",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "PCA_PWM12": {
+                "net": "PCA_PWM12",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "PCA_PWM13": {
+                "net": "PCA_PWM13",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "PCA_PWM14": {
+                "net": "PCA_PWM14",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "PCA_PWM15": {
+                "net": "PCA_PWM15",
                 "ruleMap": {
                     "TrackPhysics": ""
                 }
